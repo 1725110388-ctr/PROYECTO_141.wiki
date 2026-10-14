@@ -1,9 +1,9 @@
 Problemática: 
 Al hablar con nuestro interesado este nos dio diversas problemáticas a resolver con respecto a la información y el manejo de sus pacientes:
 
-Pérdida constante de información: Al hacer uso de expedientes clínicos en papel al hacer el traslado del expediente desde el lugar de trabajo de su secretaria hasta el consultorio este sufría de daños o pérdida de hojas.
-Falta de asistencia por parte de los pacientes a sus citas: En el momento de agendar su cita se le registra al paciente en un carnet de asistencia en donde se registraba el día de la cita y la hora, al registrarla en el carnet refieren los pacientes que este sufre de daños o pérdidas y dado a esto no recuerdan en qué periodo se le asignó su cita y al no tener forma de comunicarse con el consultorio este no asiste a ello.
-Falta de asesoramiento con respecto a tratamientos: El paciente al no tener un sitio en el cual informarse sobre un tratamiento odontológico y no saber cuánto podría llegar a costar este tiene que buscar consultorios dentales en Google maps o internet que solo refieren del lugar en donde se encuentra y no de información fundamental para que este se abastezca de información.
+* Pérdida constante de información: Al hacer uso de expedientes clínicos en papel al hacer el traslado del expediente desde el lugar de trabajo de su secretaria hasta el consultorio este sufría de daños o pérdida de hojas.
+* Falta de asistencia por parte de los pacientes a sus citas: En el momento de agendar su cita se le registra al paciente en un carnet de asistencia en donde se registraba el día de la cita y la hora, al registrarla en el carnet refieren los pacientes que este sufre de daños o pérdidas y dado a esto no recuerdan en qué periodo se le asignó su cita y al no tener forma de comunicarse con el consultorio este no asiste a ello.
+* Falta de asesoramiento con respecto a tratamientos: El paciente al no tener un sitio en el cual informarse sobre un tratamiento odontológico y no saber cuánto podría llegar a costar este tiene que buscar consultorios dentales en Google maps o internet que solo refieren del lugar en donde se encuentra y no de información fundamental para que este se abastezca de información.
 
 
 Soluciones:
